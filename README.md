@@ -1,0 +1,2 @@
+# akyeritSchoolMgtSystemServer
+The Backend
