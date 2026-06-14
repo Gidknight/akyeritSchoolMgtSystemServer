@@ -1,0 +1,38 @@
+services:
+  app:
+    build: .
+    ports:
+      - "4173:4173"
+    environment:
+      NODE_ENV: production
+      HOST: 0.0.0.0
+      PORT: 4173
+      STORAGE_DRIVER: postgres
+      DATABASE_URL: postgresql://schoolcore:schoolcore@postgres:5432/schoolcore
+      DATABASE_SSL: false
+      JWT_SECRET: replace-this-in-production
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  postgres:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: schoolcore
+      POSTGRES_USER: schoolcore
+      POSTGRES_PASSWORD: schoolcore
+    ports:
+      - "5432:5432"
+    volumes:
+      - schoolcore-postgres:/var/lib/postgresql/data
+      - ./database/schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+      - ./database/seed.sql:/docker-entrypoint-initdb.d/02-seed.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U schoolcore -d schoolcore"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  schoolcore-postgres:
