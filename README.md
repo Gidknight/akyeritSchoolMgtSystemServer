@@ -1,141 +1,98 @@
-# SchoolCore Enterprise
+<p align="center">
+  <a href="http://nestjs.com/" target="blank"><img src="https://nestjs.com/img/logo-small.svg" width="120" alt="Nest Logo" /></a>
+</p>
 
-SchoolCore Enterprise is a publishable fullstack school management platform for multi-campus operations, admissions, academics, finance, staff, parent communication, logistics, library, inventory, compliance, and executive analytics.
+[circleci-image]: https://img.shields.io/circleci/build/github/nestjs/nest/master?token=abc123def456
+[circleci-url]: https://circleci.com/gh/nestjs/nest
 
-The app ships with:
+  <p align="center">A progressive <a href="http://nodejs.org" target="_blank">Node.js</a> framework for building efficient and scalable server-side applications.</p>
+    <p align="center">
+<a href="https://www.npmjs.com/~nestjscore" target="_blank"><img src="https://img.shields.io/npm/v/@nestjs/core.svg" alt="NPM Version" /></a>
+<a href="https://www.npmjs.com/~nestjscore" target="_blank"><img src="https://img.shields.io/npm/l/@nestjs/core.svg" alt="Package License" /></a>
+<a href="https://www.npmjs.com/~nestjscore" target="_blank"><img src="https://img.shields.io/npm/dm/@nestjs/common.svg" alt="NPM Downloads" /></a>
+<a href="https://circleci.com/gh/nestjs/nest" target="_blank"><img src="https://img.shields.io/circleci/build/github/nestjs/nest/master" alt="CircleCI" /></a>
+<a href="https://discord.gg/G7Qnnhy" target="_blank"><img src="https://img.shields.io/badge/discord-online-brightgreen.svg" alt="Discord"/></a>
+<a href="https://opencollective.com/nest#backer" target="_blank"><img src="https://opencollective.com/nest/backers/badge.svg" alt="Backers on Open Collective" /></a>
+<a href="https://opencollective.com/nest#sponsor" target="_blank"><img src="https://opencollective.com/nest/sponsors/badge.svg" alt="Sponsors on Open Collective" /></a>
+  <a href="https://paypal.me/kamilmysliwiec" target="_blank"><img src="https://img.shields.io/badge/Donate-PayPal-ff3f59.svg" alt="Donate us"/></a>
+    <a href="https://opencollective.com/nest#sponsor"  target="_blank"><img src="https://img.shields.io/badge/Support%20us-Open%20Collective-41B883.svg" alt="Support us"></a>
+  <a href="https://twitter.com/nestframework" target="_blank"><img src="https://img.shields.io/twitter/follow/nestframework.svg?style=social&label=Follow" alt="Follow us on Twitter"></a>
+</p>
+  <!--[![Backers on Open Collective](https://opencollective.com/nest/backers/badge.svg)](https://opencollective.com/nest#backer)
+  [![Sponsors on Open Collective](https://opencollective.com/nest/sponsors/badge.svg)](https://opencollective.com/nest#sponsor)-->
 
-- Enterprise browser console in `index.html`, `styles.css`, and `app.js`
-- Node.js backend API in `server.mjs`
-- Password hashing, signed sessions, RBAC permissions, security headers, and audit logging
-- Local JSON persistence for zero-setup development
-- PostgreSQL schema and seed data for production deployments
-- Docker, Docker Compose, and Render deployment configuration
+## Description
 
-## Enterprise Modules
+[Nest](https://github.com/nestjs/nest) framework TypeScript starter repository.
 
-- Multi-campus tenant profile and enterprise module health
-- Student admissions, class allocation, attendance, behavior/risk indicators, and fee status
-- Staff directory, payroll runs, leave requests, and role-based access
-- Academic subjects, timetable, exams, results, GPA-ready records, and performance dashboards
-- Finance invoices, expenses, payment provider readiness, and fee reminder queue
-- Parent portal, notification queue, and communications outbox
-- Library catalog, loans, return tracking, and fine calculations
-- Hostel rooms, transport routes, vehicles, and pickup records
-- Inventory assets, procurement approvals, and asset value tracking
-- Compliance reports, document retention, audit trails, and risk signals
+## Project setup
 
-## Demo Access
-
-The enterprise console signs in with the seeded super admin:
-
-```text
-admin@schoolcore.local
-Admin@12345
+```bash
+$ npm install
 ```
 
-Use these credentials for API login tests:
+## Compile and run the project
 
-```http
-POST /api/auth/login
+```bash
+# development
+$ npm run start
+
+# watch mode
+$ npm run start:dev
+
+# production mode
+$ npm run start:prod
 ```
 
-## Quick Start
+## Run tests
 
-```powershell
-npm install
-npm run reset:data
-npm run dev
+```bash
+# unit tests
+$ npm run test
+
+# e2e tests
+$ npm run test:e2e
+
+# test coverage
+$ npm run test:cov
 ```
 
-Open:
+## Deployment
 
-```text
-http://127.0.0.1:4173
+When you're ready to deploy your NestJS application to production, there are some key steps you can take to ensure it runs as efficiently as possible. Check out the [deployment documentation](https://docs.nestjs.com/deployment) for more information.
+
+If you are looking for a cloud-based platform to deploy your NestJS application, check out [Mau](https://mau.nestjs.com), our official platform for deploying NestJS applications on AWS. Mau makes deployment straightforward and fast, requiring just a few simple steps:
+
+```bash
+$ npm install -g @nestjs/mau
+$ mau deploy
 ```
 
-By default, local enterprise data is stored in:
+With Mau, you can deploy your application in just a few clicks, allowing you to focus on building features rather than managing infrastructure.
 
-```text
-data/schoolcore.local.json
-```
+## Resources
 
-## Verification
+Check out a few resources that may come in handy when working with NestJS:
 
-```powershell
-npm run check
-npm run verify
-```
+- Visit the [NestJS Documentation](https://docs.nestjs.com) to learn more about the framework.
+- For questions and support, please visit our [Discord channel](https://discord.gg/G7Qnnhy).
+- To dive deeper and get more hands-on experience, check out our official video [courses](https://courses.nestjs.com/).
+- Deploy your application to AWS with the help of [NestJS Mau](https://mau.nestjs.com) in just a few clicks.
+- Visualize your application graph and interact with the NestJS application in real-time using [NestJS Devtools](https://devtools.nestjs.com).
+- Need help with your project (part-time to full-time)? Check out our official [enterprise support](https://enterprise.nestjs.com).
+- To stay in the loop and get updates, follow us on [X](https://x.com/nestframework) and [LinkedIn](https://linkedin.com/company/nestjs).
+- Looking for a job, or have a job to offer? Check out our official [Jobs board](https://jobs.nestjs.com).
 
-`npm run verify` starts an isolated local server, signs in, verifies protected enterprise endpoints, writes sample records, checks audit logs, and confirms private files are not exposed.
+## Support
 
-## Environment
+Nest is an MIT-licensed open source project. It can grow thanks to the sponsors and support by the amazing backers. If you'd like to join them, please [read more here](https://docs.nestjs.com/support).
 
-Copy `.env.example` to `.env` and adjust values.
+## Stay in touch
 
-Use local JSON storage:
+- Author - [Kamil Myśliwiec](https://twitter.com/kammysliwiec)
+- Website - [https://nestjs.com](https://nestjs.com/)
+- Twitter - [@nestframework](https://twitter.com/nestframework)
 
-```env
-STORAGE_DRIVER=json
-```
+## License
 
-Use PostgreSQL:
-
-```env
-STORAGE_DRIVER=postgres
-DATABASE_URL=postgresql://user:password@host:5432/database
-DATABASE_SSL=false
-RUN_MIGRATIONS=true
-RUN_SEED=true
-JWT_SECRET=replace-with-a-long-random-secret
-```
-
-## Protected API Surface
-
-- `POST /api/auth/login`
-- `GET /api/health`
-- `GET /api/bootstrap`
-- `GET /api/enterprise/overview`
-- `GET /api/enterprise/:collection`
-- `GET /api/audit-logs`
-- `GET /api/users`
-- `POST /api/users`
-- `PATCH /api/users/:userId/status`
-- `PATCH /api/school`
-- `POST /api/campuses`
-- `GET /api/students`
-- `POST /api/students`
-- `PATCH /api/attendance/:studentId`
-- `GET /api/staff`
-- `GET /api/expenses`
-- `GET /api/messages`
-- `POST /api/messages`
-- `POST /api/reminders/fees`
-
-All enterprise routes except health and login require a signed bearer token.
-
-## Docker Deployment
-
-```powershell
-docker compose up --build
-```
-
-This starts the app and PostgreSQL. The database initializes with:
-
-- `database/schema.sql`
-- `database/seed.sql`
-
-Open:
-
-```text
-http://127.0.0.1:4173
-```
-
-## Production Notes
-
-- Set `HOST=0.0.0.0` on hosted environments.
-- Set a strong `JWT_SECRET`; never use the demo secret in production.
-- Use `STORAGE_DRIVER=postgres` for persistent production deployments.
-- Set `DATABASE_SSL=true` when your hosted PostgreSQL provider requires SSL.
-- Keep `RUN_MIGRATIONS=true` only when startup migrations are part of your release process.
-- Replace demo credentials and rotate seeded passwords before a real launch.
-- Payment keys are represented in `.env.example` for Paystack, Flutterwave, and Stripe.
+Nest is [MIT licensed](https://github.com/nestjs/nest/blob/master/LICENSE).
